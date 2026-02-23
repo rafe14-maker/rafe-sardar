@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafe Sardar</title>
+    <meta name="description" content="Personal website of Rafe Sardar, an entrepreneur and businessman.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">RS.</a>
+
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="navHome">Home</a></li>
+                <li><a href="#about" data-i18n="navAbout">About</a></li>
+                <li><a href="#services" data-i18n="navServices">Services</a></li>
+                <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+            </ul>
+
+            <div class="controls">
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="lang-toggle" class="lang-btn icon-btn" aria-label="Toggle Language">BN</button>
+                <button class="icon-btn mobile-menu-btn" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero reveal">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span data-i18n="heroGreeting">Hi, I'm</span><br>
+                    <span data-i18n="heroName" class="gradient-text">Rafe Sardar</span>
+                </h1>
+                <h2 data-i18n="heroTitle">Businessman & Student</h2>
+                <p data-i18n="heroDesc">I am a student and businessman with a strong passion for business and
+                    technology.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn" data-i18n="btnExplore">Explore Ventures</a>
+                    <a href="#contact" class="btn btn-outline" data-i18n="btnContact">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper tilt-container">
+                    <div class="profile-glow"></div>
+                    <img src="profile.jpg" alt="Rafe Sardar" class="profile-img" id="profile-pic">
+                    <div class="floating-badge badge-1"><i class="fas fa-rocket"></i></div>
+                    <div class="floating-badge badge-2"><i class="fas fa-lightbulb"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about reveal">
+            <h2 class="section-title" data-i18n="aboutTitle">About <span class="gradient-text">Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p data-i18n="aboutP1">I am currently balancing my studies with my entrepreneurial pursuits. My core
+                        interests lie at the intersection of business and technology.</p>
+                    <p data-i18n="aboutP2">I currently run two businesses—an offline store and a website selling
+                        platform—and I have plans to launch over 10 more ventures in the future.</p>
+                </div>
+                <div class="stats-container">
+                    <div class="stat-box" id="stat-1">
+                        <h3>2</h3>
+                        <p data-i18n="stat1">Active Businesses</p>
+                    </div>
+                    <div class="stat-box" id="stat-2">
+                        <h3>10+</h3>
+                        <p data-i18n="stat2">Planned Ventures</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services reveal">
+            <h2 class="section-title" data-i18n="servicesTitle">My <span class="gradient-text">Ventures</span></h2>
+            <div class="services-grid">
+                <div class="service-card" id="venture-1">
+                    <div class="icon-wrapper"><i class="fas fa-store service-icon"></i></div>
+                    <h3 data-i18n="srv1Title">Offline Store</h3>
+                    <p data-i18n="srv1Desc">Running a successful physical retail location serving the local community.
+                    </p>
+                </div>
+                <div class="service-card" id="venture-2">
+                    <div class="icon-wrapper"><i class="fas fa-laptop-code service-icon"></i></div>
+                    <h3 data-i18n="srv2Title">Website Selling</h3>
+                    <p data-i18n="srv2Desc">Building and selling digital products and website.</p>
+                </div>
+                <div class="service-card" id="venture-3">
+                    <div class="icon-wrapper"><i class="fas fa-lightbulb service-icon"></i></div>
+                    <h3 data-i18n="srv3Title">Future Ventures</h3>
+                    <p data-i18n="srv3Desc">Planning and developing 10+ new business ideas bridging tech and retail.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact reveal">
+            <h2 class="section-title" data-i18n="contactTitle">Get in <span class="gradient-text">Touch</span></h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4 data-i18n="contactEmail">Email Me</h4>
+                            <p>rafesardar14@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4 data-i18n="contactLoc">Location</h4>
+                            <p data-i18n="locText">Dhaka, Bangladesh</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/Rafi00100" target="_blank" aria-label="Facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/rafee_019" target="_blank" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <input type="hidden" name="access_key" value="5df96e99-9598-4ed2-b408-04f4f6ecd079">
+                    <div class="input-group">
+                        <input type="text" id="name" name="name" data-i18n="formName" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" name="email" data-i18n="formEmail" placeholder="Your Email"
+                            required>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" name="message" data-i18n="formMsg" placeholder="Your Message"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn" data-i18n="formBtn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footerText">© 2026 Rafe Sardar. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
